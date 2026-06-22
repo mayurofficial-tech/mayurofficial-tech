@@ -24,7 +24,7 @@
 
 ###
 
-<p data-importer="text" align="left">I'm mayur from suart,india<br><br>- 🔭 I’m working on Data Science & Machine Learning projects.<br>- 🌱 I’m currently learning Advanced ML, Statistics, and Data Analytics.<br>- 📊 Passionate about Data Visualization and Business Insights.<br>- 💻 Skilled in Python, SQL, Power BI, Pandas, and Scikit-Learn.<br>- ⚡ In my free time, I build projects and explore new AI/ML technologies.</p>
+<p data-importer="text" align="left">I'm mayur from surat,india<br><br>- 🔭 I’m working on Data Science & Machine Learning projects.<br>- 🌱 I’m currently learning Advanced ML, Statistics, and Data Analytics.<br>- 📊 Passionate about Data Visualization and Business Insights.<br>- 💻 Skilled in Python, SQL, Power BI, Pandas, and Scikit-Learn.<br>- ⚡ In my free time, I build projects and explore new AI/ML technologies.</p>
 
 ###
 
