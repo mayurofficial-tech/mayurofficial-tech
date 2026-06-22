@@ -56,20 +56,3 @@
   <img src="https://streak-stats.demolab.com?user=mayurofficial-tech&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
 
-###
-
-<br clear="both">
-
-<img data-importer="snake" src="https://raw.githubusercontent.com/mayurofficial-tech/mayurofficial-tech/snake-output/snake.svg" alt="Snake animation" />
-
-###
-
-<br clear="both">
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayurofficial-tech/mayurofficial-tech/pacman-output/breakout-contribution-graph-dark.svg?game=breakout">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mayurofficial-tech/mayurofficial-tech/pacman-output/breakout-contribution-graph.svg?game=breakout">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/mayurofficial-tech/mayurofficial-tech/pacman-output/breakout-contribution-graph.svg?game=breakout">
-</picture>
-
-###
